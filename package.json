@@ -50,5 +50,11 @@
   },
   "bugs": {
     "url": "https://github.com/gitset-dev/gitset-cli-v2/issues"
+  },
+  "pnpm": {
+    "overrides": {
+      "protobufjs@>=7.5.0 <=7.6.4": "^7.6.5",
+      "ws@>=8.0.0 <8.23.0": "^8.23.0"
+    }
   }
 }
